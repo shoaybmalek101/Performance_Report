@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MMG Performance Test Report</title>
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Calibri',Calibri,Arial,sans-serif; font-size:11pt;
+       color:#1A1A2E; background:#F2F2F2; }
+.page { max-width:1100px; margin:0 auto; background:#FFFFFF;
+         padding:32px 40px 48px; }
+h1 { font-size:22pt; color:#1F3864; border-bottom:3px solid #2E75B6;
+      padding-bottom:8px; margin-bottom:20px; }
+h2 { font-size:14pt; color:#1F3864; margin:28px 0 10px;
+      border-left:4px solid #2E75B6; padding-left:10px; }
+h3 { font-size:12pt; color:#2E75B6; margin:18px 0 6px; }
+p  { line-height:1.6; margin-bottom:6px; }
+.meta-grid { display:grid; grid-template-columns:1fr 1fr;
+              gap:6px 32px; margin-bottom:24px; }
+.meta-row { display:flex; gap:8px; font-size:10.5pt; }
+.meta-label { font-weight:bold; color:#1F3864; min-width:140px; }
+table { width:100%; border-collapse:collapse; font-size:10pt; margin-bottom:16px; }
+th { background:#1F3864; color:#FFFFFF; padding:7px 10px;
+      text-align:left; font-size:10pt; white-space:nowrap; }
+td { padding:6px 10px; border-bottom:1px solid #dde3ec; }
+tr:nth-child(even) td { background:#FFFFFF; }
+tr:hover td { background:#D6E4F0; }
+.hi-red { color:#C00000; font-weight:bold; }
+.hi-green { color:#375623; font-weight:bold; }
+.total-row td { background:#1F3864 !important; color:#FFFFFF !important; font-weight:bold; font-size:10.5pt; }
+tr:hover .total-row td { background:#1F3864 !important; }
+.key-row td { background:#D6E4F0 !important; border-top:1px solid #333 !important; border-bottom:1px solid #333 !important; }
+.key-row td:first-child { border-left:1px solid #333 !important; }
+.key-row td:last-child { border-right:1px solid #333 !important; }
+tr:hover.key-row td { background:#D6E4F0 !important; }
+.summary-cards { display:grid; grid-template-columns:repeat(4,1fr);
+                  gap:14px; margin:16px 0 24px; }
+.card { background:#D6E4F0; border-radius:6px; padding:14px 16px;
+         border-top:4px solid #2E75B6; }
+.card.red { background:#FFDAD6; border-top-color:#C00000; }
+.card.green { background:#E2EFDA; border-top-color:#375623; }
+.card-val { font-size:20pt; font-weight:bold; color:#1F3864; }
+.card-lbl { font-size:9pt; color:#555; margin-top:2px; }
+.footer { margin-top:36px; font-size:9pt; color:#888;
+           border-top:1px solid #dde3ec; padding-top:10px; }
+@media print {
+  body { background:#FFFFFF; }
+  .page { padding:0; }
+}
+</style>
+
+</head>
+<body>
+<div class="page">
+  <h1>MMG Performance Test Report</h1>
+
+  <h2>Objective</h2>
+  <p>To validate the <strong>MMG</strong> application performance under the defined load conditions
+  across all configured test scenarios. The test measures response time, throughput, and error rate
+  and identifies endpoints that may exhibit performance degradation or potential bottlenecks.</p>
+  
+<table style="width:auto;min-width:500px;margin-top:10px;">
+  <thead><tr>
+    <th>#</th><th>Thread Group</th><th>Users</th><th>Ramp-Up</th><th>Duration</th>
+  </tr></thead>
+  <tbody><tr><td>1</td><td>LOGIN</td><td>1</td><td>1s</td><td>N/A</td></tr></tbody>
+</table>
+
+  <h2>Test Summary</h2>
+  <div class="meta-grid">
+    <div class="meta-row"><span class="meta-label">Project:</span><span>MMG Performance Test</span></div>
+    <div class="meta-row"><span class="meta-label">Environment:</span><span>Staging</span></div>
+    <div class="meta-row"><span class="meta-label">Tool Used:</span><span>Apache JMeter 5.6.3</span></div>
+    <div class="meta-row"><span class="meta-label">Test Type:</span><span>Performance / Load Test</span></div>
+    <div class="meta-row"><span class="meta-label">Start Time:</span><span>09-Sep-2026 17:44:11</span></div>
+    <div class="meta-row"><span class="meta-label">Duration:</span><span>0m 14s</span></div>
+    <div class="meta-row"><span class="meta-label">Run By:</span><span>Bina</span></div>
+    <div class="meta-row"><span class="meta-label">Report Generated:</span><span>09-Sep-2026 17:50</span></div>
+    <div class="meta-row"><span class="meta-label">Metrics Evaluated:</span>
+      <span>Response Time (ms), Throughput, Error Rate</span></div>
+  </div>
+
+  
+<div class="summary-cards">
+  <div class="card"><div class="card-val">20</div>
+    <div class="card-lbl">Total Samples</div></div>
+  <div class="card green"><div class="card-val">0.0%</div>
+    <div class="card-lbl">Error Rate</div></div>
+  <div class="card"><div class="card-val">465 ms</div>
+    <div class="card-lbl">Avg Response Time</div></div>
+  <div class="card"><div class="card-val">2.14202/s</div>
+    <div class="card-lbl">Throughput</div></div>
+</div>
+
+  <h2>Statistics</h2>
+  <p style="font-size:9.5pt;color:#555;margin-bottom:6px;">Avg response times highlighted in red exceed 3000ms threshold.</p>
+  
+<table>
+  <thead><tr><th>Label</th><th># Samples</th><th>Avg (ms)</th><th>Median (ms)</th>
+  <th>Min (ms)</th><th>Max (ms)</th><th>90th %ile</th><th>95th %ile</th><th>99th %ile</th>
+  <th>Error %</th><th>Throughput</th></tr></thead>
+  <tbody><tr><td>/api/auth/login-96</td><td>1</td>
+  <td>1591</td><td>1591</td><td>1591</td><td>1591</td>
+  <td>1591</td><td>1591</td><td>1591</td>
+  <td class="hi-green">0.00%</td><td>0.63/sec</td></tr><tr><td>/api/auth/me-97</td><td>1</td>
+  <td>311</td><td>311</td><td>311</td><td>311</td>
+  <td>311</td><td>311</td><td>311</td>
+  <td class="hi-green">0.00%</td><td>3.22/sec</td></tr><tr><td>/api/auth/status</td><td>1</td>
+  <td>284</td><td>284</td><td>284</td><td>284</td>
+  <td>284</td><td>284</td><td>284</td>
+  <td class="hi-green">0.00%</td><td>3.52/sec</td></tr><tr><td>/api/pq/0747689a-4f46-4674-abd1-a5c5da7a640a-114</td><td>1</td>
+  <td>311</td><td>311</td><td>311</td><td>311</td>
+  <td>311</td><td>311</td><td>311</td>
+  <td class="hi-green">0.00%</td><td>3.22/sec</td></tr><tr><td>/api/states-122</td><td>1</td>
+  <td>560</td><td>560</td><td>560</td><td>560</td>
+  <td>560</td><td>560</td><td>560</td>
+  <td class="hi-green">0.00%</td><td>1.79/sec</td></tr><tr><td>/api/pq/0747689a-4f46-4674-abd1-a5c5da7a640a/hb/step1-231</td><td>1</td>
+  <td>383</td><td>383</td><td>383</td><td>383</td>
+  <td>383</td><td>383</td><td>383</td>
+  <td class="hi-green">0.00%</td><td>2.61/sec</td></tr><tr><td>/api/pq/0747689a-4f46-4674-abd1-a5c5da7a640a/hb/step2-238</td><td>1</td>
+  <td>396</td><td>396</td><td>396</td><td>396</td>
+  <td>396</td><td>396</td><td>396</td>
+  <td class="hi-green">0.00%</td><td>2.53/sec</td></tr><tr><td>/api/pq/0747689a-4f46-4674-abd1-a5c5da7a640a-239</td><td>1</td>
+  <td>395</td><td>395</td><td>395</td><td>395</td>
+  <td>395</td><td>395</td><td>395</td>
+  <td class="hi-green">0.00%</td><td>2.53/sec</td></tr><tr><td>/api/pq/0747689a-4f46-4674-abd1-a5c5da7a640a/hb/step3-246</td><td>1</td>
+  <td>309</td><td>309</td><td>309</td><td>309</td>
+  <td>309</td><td>309</td><td>309</td>
+  <td class="hi-green">0.00%</td><td>3.24/sec</td></tr><tr><td>/api/pq/0747689a-4f46-4674-abd1-a5c5da7a640a-247</td><td>1</td>
+  <td>314</td><td>314</td><td>314</td><td>314</td>
+  <td>314</td><td>314</td><td>314</td>
+  <td class="hi-green">0.00%</td><td>3.18/sec</td></tr><tr><td>/api/pq/0747689a-4f46-4674-abd1-a5c5da7a640a/hb/step4-251</td><td>1</td>
+  <td>395</td><td>395</td><td>395</td><td>395</td>
+  <td>395</td><td>395</td><td>395</td>
+  <td class="hi-green">0.00%</td><td>2.53/sec</td></tr><tr><td>/api/pq/0747689a-4f46-4674-abd1-a5c5da7a640a-252</td><td>1</td>
+  <td>373</td><td>373</td><td>373</td><td>373</td>
+  <td>373</td><td>373</td><td>373</td>
+  <td class="hi-green">0.00%</td><td>2.68/sec</td></tr><tr><td>/api/pq/0747689a-4f46-4674-abd1-a5c5da7a640a/hb/step6-264</td><td>1</td>
+  <td>421</td><td>421</td><td>421</td><td>421</td>
+  <td>421</td><td>421</td><td>421</td>
+  <td class="hi-green">0.00%</td><td>2.38/sec</td></tr><tr><td>/api/pq/0747689a-4f46-4674-abd1-a5c5da7a640a/select-loan-option-271</td><td>1</td>
+  <td>396</td><td>396</td><td>396</td><td>396</td>
+  <td>396</td><td>396</td><td>396</td>
+  <td class="hi-green">0.00%</td><td>2.53/sec</td></tr><tr><td>/api/pq/0747689a-4f46-4674-abd1-a5c5da7a640a/summary-272</td><td>1</td>
+  <td>399</td><td>399</td><td>399</td><td>399</td>
+  <td>399</td><td>399</td><td>399</td>
+  <td class="hi-green">0.00%</td><td>2.51/sec</td></tr><tr><td>/api/pq/0747689a-4f46-4674-abd1-a5c5da7a640a/hb/step7-276</td><td>1</td>
+  <td>435</td><td>435</td><td>435</td><td>435</td>
+  <td>435</td><td>435</td><td>435</td>
+  <td class="hi-green">0.00%</td><td>2.3/sec</td></tr><tr><td>/api/pq/0747689a-4f46-4674-abd1-a5c5da7a640a/results-280</td><td>1</td>
+  <td>471</td><td>471</td><td>471</td><td>471</td>
+  <td>471</td><td>471</td><td>471</td>
+  <td class="hi-green">0.00%</td><td>2.12/sec</td></tr><tr><td>Admin Login</td><td>1</td>
+  <td>738</td><td>738</td><td>738</td><td>738</td>
+  <td>738</td><td>738</td><td>738</td>
+  <td class="hi-green">0.00%</td><td>1.36/sec</td></tr><tr><td>Update Result Save</td><td>1</td>
+  <td>837</td><td>837</td><td>837</td><td>837</td>
+  <td>837</td><td>837</td><td>837</td>
+  <td class="hi-green">0.00%</td><td>1.19/sec</td></tr><tr><td>Debug Sampler</td><td>1</td>
+  <td>0</td><td>0</td><td>0</td><td>0</td>
+  <td>0</td><td>0</td><td>0</td>
+  <td class="hi-green">0.00%</td><td>0.0/sec</td></tr><tr class="total-row">
+  <td>TOTAL</td><td>20</td>
+  <td>465</td><td>395</td><td>0</td><td>1591</td>
+  <td>738</td><td>837</td><td>1591</td>
+  <td>0.0%</td><td>2.14/sec</td></tr></tbody>
+</table>
+
+  <h2>Errors</h2>
+  
+<table>
+  <thead><tr><th>Label</th><th>Response Code</th><th>Message</th></tr></thead>
+  <tbody><tr><td>/api/pq/0747689a-4f46-4674-abd1-a5c5da7a640a/select-loan-option-271</td><td>400</td><td>Bad Request</td></tr><tr><td>/api/pq/0747689a-4f46-4674-abd1-a5c5da7a640a/hb/step7-276</td><td>400</td><td>Bad Request</td></tr><tr><td>Update Result Save</td><td>409</td><td>Conflict</td></tr></tbody>
+</table>
+
+  <h2>Top 5 Errors by Sampler</h2>
+  
+<table>
+  <thead><tr><th>Sampler Label</th><th>Response Code</th><th>Count</th><th>Message</th></tr></thead>
+  <tbody><tr><td>/api/pq/0747689a-4f46-4674-abd1-a5c5da7a640a/select-loan-option-271</td><td>400</td><td>1</td><td>Bad Request</td></tr><tr><td>/api/pq/0747689a-4f46-4674-abd1-a5c5da7a640a/hb/step7-276</td><td>400</td><td>1</td><td>Bad Request</td></tr><tr><td>Update Result Save</td><td>409</td><td>1</td><td>Conflict</td></tr></tbody>
+</table>
+
+  <div class="footer">
+    Generated by MMG Performance Report Generator &bull; 09-Sep-2026 17:50
+  </div>
+</div>
+</body>
+</html>

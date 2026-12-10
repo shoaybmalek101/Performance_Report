@@ -1,0 +1,9 @@
+[     958ms] [ERROR] The source list for the Content Security Policy directive 'img-src' contains an invalid source: 'https://*.s3.*.amazonaws.com'. It will be ignored. @ https://erp.dev.szwholesale.net:52182/:0
+[     958ms] [ERROR] The source list for the Content Security Policy directive 'img-src' contains an invalid source: 'https://*.s3.*.amazonaws.com'. It will be ignored. @ https://erp.dev.szwholesale.net:52182/:0
+[    4231ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://erp.dev.szwholesale.net:52182/:0
+[   20202ms] [LOG] userToken @ https://erp.dev.szwholesale.net:52182/static/js/main.e1d8f10a.js:0
+[   20202ms] [LOG] 14|U2nlqKmuTExVY3MMmjExqxCF3kj1wzJi4kNwdm9h2c77b131 @ https://erp.dev.szwholesale.net:52182/static/js/main.e1d8f10a.js:0
+[   23928ms] [LOG] null @ https://erp.dev.szwholesale.net:52182/static/js/8550.1eba7dda.chunk.js:0
+[   23933ms] [LOG] props in searcharea @ https://erp.dev.szwholesale.net:52182/static/js/8550.1eba7dda.chunk.js:0
+[   23933ms] [LOG] POP @ https://erp.dev.szwholesale.net:52182/static/js/8550.1eba7dda.chunk.js:0
+[   24943ms] [LOG] 167 @ https://erp.dev.szwholesale.net:52182/static/js/8550.1eba7dda.chunk.js:0

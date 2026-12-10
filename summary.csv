@@ -1,0 +1,42 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+"Resolve scenario, threads, ramp-up, duration",1,126,126,126,0.00,0.000%,7.93651,0.00,0.00,.0
+POST /api/BLRAuth/GetBLRAuth,1,2780,2780,2780,0.00,0.000%,.35971,0.68,0.15,1925.0
+POST /api/UserMaster/GetUserMasterFindByBLRUserID,1,246,246,246,0.00,0.000%,4.06504,11.08,2.49,2792.0
+POST /api/CompanyInformation/Authentication,1,235,235,235,0.00,0.000%,4.25532,3.47,2.96,834.0
+POST /api/UserMaster/AddUserSubscriptionDetails,1,242,242,242,0.00,0.000%,4.13223,1.35,3.64,334.0
+POST /api/UserMaster/AddLoginActivity,1,235,235,235,0.00,0.000%,4.25532,1.39,4.25,334.0
+GET /api/UserMaster/GetUserMasterFindByUserID,1,238,238,238,0.00,0.000%,4.20168,7.41,3.39,1807.0
+GET /api/PlanDocument/GetPlanDocumentStatisticsCount,1,278,278,278,0.00,0.000%,3.59712,1.35,2.95,384.0
+GET /api/UserDocument/GetRecentDocumentUpdateFindByUserID,1,325,325,325,0.00,0.000%,3.07692,10.42,2.54,3467.0
+GET /api/Plan/GetRecentPlanFindByUserID,1,485,485,485,0.00,0.000%,2.06186,83.95,1.66,41691.0
+GET /api/UserMaster/CheckIsAssosiateUser,1,235,235,235,0.00,0.000%,4.25532,1.41,3.44,340.0
+GET /api/Plan/GetUniqueMetadataClientType,1,236,236,236,0.00,0.000%,4.23729,1.91,3.39,461.0
+POST /api/Plan/GetPlanWithPages,1,257,257,257,0.00,0.000%,3.89105,39.52,5.28,10400.0
+GET /api/Documents/GetLookupData/HideStatePlan,1,238,238,238,0.00,0.000%,4.20168,4.99,3.38,1217.0
+GET /api/Documents/GetLookupData/DocumentType,1,236,236,236,0.00,0.000%,4.23729,4.86,3.41,1175.0
+GET /api/Documents/GetClientSideTypeWithBothOption,1,614,614,614,0.00,0.000%,1.62866,1.51,1.34,951.0
+POST /api/Documents/GetDocumentFilterCombinedString,1,340,340,340,0.00,0.000%,2.94118,1.16,2.61,404.0
+POST /api/Documents/GetDocuments,1,487,487,487,0.00,0.000%,2.05339,20.84,2.49,10394.0
+POST /api/Documents/GetDocumentsLog,1,385,385,385,0.00,0.000%,2.59740,1.29,2.52,508.0
+GET /api/Documents/GetUserDocumentFindByUserDocumentId,1,3221,3221,3221,0.00,0.000%,.31046,76.93,0.26,253734.0
+GET /api/Documents/UserPreference,1,529,529,529,0.00,0.000%,1.89036,3.56,1.50,1929.0
+POST /api/Documents/GetDocumentsUsedinPlan,1,315,315,315,0.00,0.000%,3.17460,1.08,3.13,347.0
+GET /api/Documents/getTopicForDocumentEdit,1,262,262,262,0.00,0.000%,3.81679,240.85,3.10,64617.0
+GET /api/Plan/GetDocumentUpdateList,1,423,423,423,0.00,0.000%,2.36407,5.68,1.96,2461.0
+GET /api/CompanyInformation/GetCompanyInformationFindByUserId,1,242,242,242,0.00,0.000%,4.13223,2.59,3.40,641.0
+GET /api/UserLocation/GetUserLocation,1,290,290,290,0.00,0.000%,3.44828,19.26,2.77,5720.0
+GET /api/QuestionMaster/GetQuestionMaster,1,284,284,284,0.00,0.000%,3.52113,32.32,2.87,9399.0
+GET /api/InductryMaster/GetInductryMaster,1,246,246,246,0.00,0.000%,4.06504,14.74,3.25,3712.0
+GET /api/HazardMaster/GetHazardMasterFindByUserID,1,299,299,299,0.00,0.000%,3.34448,282.69,2.72,86554.0
+GET /api/UserMaster/GetUserMasterFindByParentUserId,1,249,249,249,0.00,0.000%,4.01606,46.02,3.38,11733.0
+GET /api/UserMasterAdmin/GetEnterprisedetailsid,1,240,240,240,0.00,0.000%,4.16667,7.25,3.37,1782.0
+GET /api/Plan/GetdecryptedID,1,237,237,237,0.00,0.000%,4.21941,1.37,3.36,333.0
+GET /api/Plan/GetPlanFindByID,1,237,237,237,0.00,0.000%,4.21941,3.32,3.35,805.0
+GET /api/PlanLocation/GetPlanLocation,1,243,243,243,0.00,0.000%,4.11523,21.41,3.33,5327.0
+POST /api/PlanDocument/GetDocuments,1,390,390,390,0.00,0.000%,2.56410,25.74,3.13,10281.0
+POST /api/PlanDocument/GetPlanDocuments,1,237,237,237,0.00,0.000%,4.21941,5.72,5.07,1388.0
+POST /api/Plan/GetPlanWithPages (keyword),1,240,240,240,0.00,0.000%,4.16667,18.95,5.66,4658.0
+POST /api/Documents/GetDocuments (keyword),1,404,404,404,0.00,0.000%,2.47525,25.77,3.00,10662.0
+GET /api/UserMasterAdmin/AddUserLogoutHistory,1,249,249,249,0.00,0.000%,4.01606,1.33,3.44,340.0
+Clear session variables,1,4,4,4,0.00,0.000%,250.00000,1.22,0.00,5.0
+TOTAL,40,426,4,3221,602.03,0.000%,2.32964,31.61,1.95,13896.1

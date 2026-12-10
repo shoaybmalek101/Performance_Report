@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EHSPlanBuilder_Performance_Test Performance Test Report</title>
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Calibri',Calibri,Arial,sans-serif; font-size:11pt;
+       color:#1A1A2E; background:#F2F2F2; }
+.page { max-width:1100px; margin:0 auto; background:#FFFFFF;
+         padding:32px 40px 48px; }
+h1 { font-size:22pt; color:#1F3864; border-bottom:3px solid #2E75B6;
+      padding-bottom:8px; margin-bottom:20px; }
+h2 { font-size:14pt; color:#1F3864; margin:28px 0 10px;
+      border-left:4px solid #2E75B6; padding-left:10px; }
+h3 { font-size:12pt; color:#2E75B6; margin:18px 0 6px; }
+p  { line-height:1.6; margin-bottom:6px; }
+.meta-grid { display:grid; grid-template-columns:1fr 1fr;
+              gap:6px 32px; margin-bottom:24px; }
+.meta-row { display:flex; gap:8px; font-size:10.5pt; }
+.meta-label { font-weight:bold; color:#1F3864; min-width:140px; }
+table { width:100%; border-collapse:collapse; font-size:10pt; margin-bottom:16px; }
+th { background:#1F3864; color:#FFFFFF; padding:7px 10px;
+      text-align:left; font-size:10pt; white-space:nowrap; }
+td { padding:6px 10px; border-bottom:1px solid #dde3ec; }
+tr:nth-child(even) td { background:#FFFFFF; }
+tr:hover td { background:#D6E4F0; }
+.hi-red { color:#C00000; font-weight:bold; }
+.hi-green { color:#375623; font-weight:bold; }
+.total-row td { background:#1F3864 !important; color:#FFFFFF !important; font-weight:bold; font-size:10.5pt; }
+tr:hover .total-row td { background:#1F3864 !important; }
+.key-row td { background:#D6E4F0 !important; border-top:1px solid #333 !important; border-bottom:1px solid #333 !important; }
+.key-row td:first-child { border-left:1px solid #333 !important; }
+.key-row td:last-child { border-right:1px solid #333 !important; }
+tr:hover.key-row td { background:#D6E4F0 !important; }
+.summary-cards { display:grid; grid-template-columns:repeat(4,1fr);
+                  gap:14px; margin:16px 0 24px; }
+.card { background:#D6E4F0; border-radius:6px; padding:14px 16px;
+         border-top:4px solid #2E75B6; }
+.card.red { background:#FFDAD6; border-top-color:#C00000; }
+.card.green { background:#E2EFDA; border-top-color:#375623; }
+.card-val { font-size:20pt; font-weight:bold; color:#1F3864; }
+.card-lbl { font-size:9pt; color:#555; margin-top:2px; }
+.footer { margin-top:36px; font-size:9pt; color:#888;
+           border-top:1px solid #dde3ec; padding-top:10px; }
+@media print {
+  body { background:#FFFFFF; }
+  .page { padding:0; }
+}
+</style>
+
+</head>
+<body>
+<div class="page">
+  <h1>EHSPlanBuilder_Performance_Test Performance Test Report</h1>
+
+  <h2>Objective</h2>
+  <p>To validate the <strong>EHSPlanBuilder_Performance_Test</strong> application performance under the defined load conditions
+  across all configured test scenarios. The test measures response time, throughput, and error rate
+  and identifies endpoints that may exhibit performance degradation or potential bottlenecks.</p>
+  
+<table style="width:auto;min-width:500px;margin-top:10px;">
+  <thead><tr>
+    <th>#</th><th>Thread Group</th><th>Users</th><th>Ramp-Up</th><th>Duration</th>
+  </tr></thead>
+  <tbody><tr><td>1</td><td>01 - EHS Plan Builder User Journey</td><td>1</td><td>0s</td><td>${__P(duration,60)}s</td></tr></tbody>
+</table>
+
+  <h2>Test Summary</h2>
+  <div class="meta-grid">
+    <div class="meta-row"><span class="meta-label">Project:</span><span>EHSPlanBuilder_Performance_Test Performance Test</span></div>
+    <div class="meta-row"><span class="meta-label">Environment:</span><span>Port Server (https://stage.ehsplanbuilder.blr.com/)</span></div>
+    <div class="meta-row"><span class="meta-label">Tool Used:</span><span>Apache JMeter 5.6.3</span></div>
+    <div class="meta-row"><span class="meta-label">Test Type:</span><span>Performance / Load Test</span></div>
+    <div class="meta-row"><span class="meta-label">Start Time:</span><span>08-Dec-2026 11:42:53</span></div>
+    <div class="meta-row"><span class="meta-label">Duration:</span><span>0m 19s</span></div>
+    <div class="meta-row"><span class="meta-label">Run By:</span><span>Malek Shoayb</span></div>
+    <div class="meta-row"><span class="meta-label">Report Generated:</span><span>08-Dec-2026 11:46</span></div>
+    <div class="meta-row"><span class="meta-label">Metrics Evaluated:</span>
+      <span>Response Time (ms), Throughput, Error Rate</span></div>
+  </div>
+
+  
+<div class="summary-cards">
+  <div class="card"><div class="card-val">40</div>
+    <div class="card-lbl">Total Samples</div></div>
+  <div class="card green"><div class="card-val">0.0%</div>
+    <div class="card-lbl">Error Rate</div></div>
+  <div class="card"><div class="card-val">423 ms</div>
+    <div class="card-lbl">Avg Response Time</div></div>
+  <div class="card"><div class="card-val">2.34783/s</div>
+    <div class="card-lbl">Throughput</div></div>
+</div>
+
+  <h2>Statistics</h2>
+  <p style="font-size:9.5pt;color:#555;margin-bottom:6px;">Avg response times highlighted in red exceed 300ms threshold.</p>
+  
+<table>
+  <thead><tr><th>Label</th><th># Samples</th><th>Avg (ms)</th><th>Median (ms)</th>
+  <th>Min (ms)</th><th>Max (ms)</th><th>90th %ile</th><th>95th %ile</th><th>99th %ile</th>
+  <th>Error %</th><th>Throughput</th></tr></thead>
+  <tbody><tr><td>Resolve scenario, threads, ramp-up, duration</td><td>1</td>
+  <td>23</td><td>23</td><td>23</td><td>23</td>
+  <td>23</td><td>23</td><td>23</td>
+  <td class="hi-green">0.00%</td><td>43.48/sec</td></tr><tr><td>POST /api/BLRAuth/GetBLRAuth</td><td>1</td>
+  <td class="hi-red">2587</td><td>2587</td><td>2587</td><td>2587</td>
+  <td>2587</td><td>2587</td><td>2587</td>
+  <td class="hi-green">0.00%</td><td>0.39/sec</td></tr><tr><td>POST /api/UserMaster/GetUserMasterFindByBLRUserID</td><td>1</td>
+  <td>240</td><td>240</td><td>240</td><td>240</td>
+  <td>240</td><td>240</td><td>240</td>
+  <td class="hi-green">0.00%</td><td>4.17/sec</td></tr><tr><td>POST /api/CompanyInformation/Authentication</td><td>1</td>
+  <td>230</td><td>230</td><td>230</td><td>230</td>
+  <td>230</td><td>230</td><td>230</td>
+  <td class="hi-green">0.00%</td><td>4.35/sec</td></tr><tr><td>POST /api/UserMaster/AddUserSubscriptionDetails</td><td>1</td>
+  <td>249</td><td>249</td><td>249</td><td>249</td>
+  <td>249</td><td>249</td><td>249</td>
+  <td class="hi-green">0.00%</td><td>4.02/sec</td></tr><tr><td>POST /api/UserMaster/AddLoginActivity</td><td>1</td>
+  <td>229</td><td>229</td><td>229</td><td>229</td>
+  <td>229</td><td>229</td><td>229</td>
+  <td class="hi-green">0.00%</td><td>4.37/sec</td></tr><tr><td>GET /api/UserMaster/GetUserMasterFindByUserID</td><td>1</td>
+  <td>232</td><td>232</td><td>232</td><td>232</td>
+  <td>232</td><td>232</td><td>232</td>
+  <td class="hi-green">0.00%</td><td>4.31/sec</td></tr><tr><td>GET /api/PlanDocument/GetPlanDocumentStatisticsCount</td><td>1</td>
+  <td>248</td><td>248</td><td>248</td><td>248</td>
+  <td>248</td><td>248</td><td>248</td>
+  <td class="hi-green">0.00%</td><td>4.03/sec</td></tr><tr><td>GET /api/UserDocument/GetRecentDocumentUpdateFindByUserID</td><td>1</td>
+  <td class="hi-red">320</td><td>320</td><td>320</td><td>320</td>
+  <td>320</td><td>320</td><td>320</td>
+  <td class="hi-green">0.00%</td><td>3.12/sec</td></tr><tr><td>GET /api/Plan/GetRecentPlanFindByUserID</td><td>1</td>
+  <td class="hi-red">472</td><td>472</td><td>472</td><td>472</td>
+  <td>472</td><td>472</td><td>472</td>
+  <td class="hi-green">0.00%</td><td>2.12/sec</td></tr><tr><td>GET /api/UserMaster/CheckIsAssosiateUser</td><td>1</td>
+  <td>232</td><td>232</td><td>232</td><td>232</td>
+  <td>232</td><td>232</td><td>232</td>
+  <td class="hi-green">0.00%</td><td>4.31/sec</td></tr><tr><td>GET /api/Plan/GetUniqueMetadataClientType</td><td>1</td>
+  <td class="hi-red">516</td><td>516</td><td>516</td><td>516</td>
+  <td>516</td><td>516</td><td>516</td>
+  <td class="hi-green">0.00%</td><td>1.94/sec</td></tr><tr><td>POST /api/Plan/GetPlanWithPages</td><td>1</td>
+  <td class="hi-red">435</td><td>435</td><td>435</td><td>435</td>
+  <td>435</td><td>435</td><td>435</td>
+  <td class="hi-green">0.00%</td><td>2.3/sec</td></tr><tr><td>GET /api/Documents/GetLookupData/HideStatePlan</td><td>1</td>
+  <td class="hi-red">813</td><td>813</td><td>813</td><td>813</td>
+  <td>813</td><td>813</td><td>813</td>
+  <td class="hi-green">0.00%</td><td>1.23/sec</td></tr><tr><td>GET /api/Documents/GetLookupData/DocumentType</td><td>1</td>
+  <td class="hi-red">505</td><td>505</td><td>505</td><td>505</td>
+  <td>505</td><td>505</td><td>505</td>
+  <td class="hi-green">0.00%</td><td>1.98/sec</td></tr><tr><td>GET /api/Documents/GetClientSideTypeWithBothOption</td><td>1</td>
+  <td class="hi-red">564</td><td>564</td><td>564</td><td>564</td>
+  <td>564</td><td>564</td><td>564</td>
+  <td class="hi-green">0.00%</td><td>1.77/sec</td></tr><tr><td>POST /api/Documents/GetDocumentFilterCombinedString</td><td>1</td>
+  <td>237</td><td>237</td><td>237</td><td>237</td>
+  <td>237</td><td>237</td><td>237</td>
+  <td class="hi-green">0.00%</td><td>4.22/sec</td></tr><tr><td>POST /api/Documents/GetDocuments</td><td>1</td>
+  <td class="hi-red">406</td><td>406</td><td>406</td><td>406</td>
+  <td>406</td><td>406</td><td>406</td>
+  <td class="hi-green">0.00%</td><td>2.46/sec</td></tr><tr><td>POST /api/Documents/GetDocumentsLog</td><td>1</td>
+  <td>229</td><td>229</td><td>229</td><td>229</td>
+  <td>229</td><td>229</td><td>229</td>
+  <td class="hi-green">0.00%</td><td>4.37/sec</td></tr><tr><td>GET /api/Documents/GetUserDocumentFindByUserDocumentId</td><td>1</td>
+  <td class="hi-red">1824</td><td>1824</td><td>1824</td><td>1824</td>
+  <td>1824</td><td>1824</td><td>1824</td>
+  <td class="hi-green">0.00%</td><td>0.55/sec</td></tr><tr><td>GET /api/Documents/UserPreference</td><td>1</td>
+  <td>233</td><td>233</td><td>233</td><td>233</td>
+  <td>233</td><td>233</td><td>233</td>
+  <td class="hi-green">0.00%</td><td>4.29/sec</td></tr><tr><td>POST /api/Documents/GetDocumentsUsedinPlan</td><td>1</td>
+  <td>238</td><td>238</td><td>238</td><td>238</td>
+  <td>238</td><td>238</td><td>238</td>
+  <td class="hi-green">0.00%</td><td>4.2/sec</td></tr><tr><td>GET /api/Documents/getTopicForDocumentEdit</td><td>1</td>
+  <td>237</td><td>237</td><td>237</td><td>237</td>
+  <td>237</td><td>237</td><td>237</td>
+  <td class="hi-green">0.00%</td><td>4.22/sec</td></tr><tr><td>GET /api/Plan/GetDocumentUpdateList</td><td>1</td>
+  <td class="hi-red">361</td><td>361</td><td>361</td><td>361</td>
+  <td>361</td><td>361</td><td>361</td>
+  <td class="hi-green">0.00%</td><td>2.77/sec</td></tr><tr><td>GET /api/CompanyInformation/GetCompanyInformationFindByUserId</td><td>1</td>
+  <td>233</td><td>233</td><td>233</td><td>233</td>
+  <td>233</td><td>233</td><td>233</td>
+  <td class="hi-green">0.00%</td><td>4.29/sec</td></tr><tr><td>GET /api/UserLocation/GetUserLocation</td><td>1</td>
+  <td>235</td><td>235</td><td>235</td><td>235</td>
+  <td>235</td><td>235</td><td>235</td>
+  <td class="hi-green">0.00%</td><td>4.26/sec</td></tr><tr><td>GET /api/QuestionMaster/GetQuestionMaster</td><td>1</td>
+  <td>250</td><td>250</td><td>250</td><td>250</td>
+  <td>250</td><td>250</td><td>250</td>
+  <td class="hi-green">0.00%</td><td>4.0/sec</td></tr><tr><td>GET /api/InductryMaster/GetInductryMaster</td><td>1</td>
+  <td>232</td><td>232</td><td>232</td><td>232</td>
+  <td>232</td><td>232</td><td>232</td>
+  <td class="hi-green">0.00%</td><td>4.31/sec</td></tr><tr><td>GET /api/HazardMaster/GetHazardMasterFindByUserID</td><td>1</td>
+  <td>269</td><td>269</td><td>269</td><td>269</td>
+  <td>269</td><td>269</td><td>269</td>
+  <td class="hi-green">0.00%</td><td>3.72/sec</td></tr><tr><td>GET /api/UserMaster/GetUserMasterFindByParentUserId</td><td>1</td>
+  <td>243</td><td>243</td><td>243</td><td>243</td>
+  <td>243</td><td>243</td><td>243</td>
+  <td class="hi-green">0.00%</td><td>4.12/sec</td></tr><tr><td>GET /api/UserMasterAdmin/GetEnterprisedetailsid</td><td>1</td>
+  <td>234</td><td>234</td><td>234</td><td>234</td>
+  <td>234</td><td>234</td><td>234</td>
+  <td class="hi-green">0.00%</td><td>4.27/sec</td></tr><tr><td>GET /api/Plan/GetdecryptedID</td><td>1</td>
+  <td>229</td><td>229</td><td>229</td><td>229</td>
+  <td>229</td><td>229</td><td>229</td>
+  <td class="hi-green">0.00%</td><td>4.37/sec</td></tr><tr><td>GET /api/Plan/GetPlanFindByID</td><td>1</td>
+  <td>230</td><td>230</td><td>230</td><td>230</td>
+  <td>230</td><td>230</td><td>230</td>
+  <td class="hi-green">0.00%</td><td>4.35/sec</td></tr><tr><td>GET /api/PlanLocation/GetPlanLocation</td><td>1</td>
+  <td>236</td><td>236</td><td>236</td><td>236</td>
+  <td>236</td><td>236</td><td>236</td>
+  <td class="hi-green">0.00%</td><td>4.24/sec</td></tr><tr><td>POST /api/PlanDocument/GetDocuments</td><td>1</td>
+  <td class="hi-red">384</td><td>384</td><td>384</td><td>384</td>
+  <td>384</td><td>384</td><td>384</td>
+  <td class="hi-green">0.00%</td><td>2.6/sec</td></tr><tr><td>POST /api/PlanDocument/GetPlanDocuments</td><td>1</td>
+  <td>256</td><td>256</td><td>256</td><td>256</td>
+  <td>256</td><td>256</td><td>256</td>
+  <td class="hi-green">0.00%</td><td>3.91/sec</td></tr><tr><td>POST /api/Plan/GetPlanWithPages (keyword)</td><td>1</td>
+  <td class="hi-red">398</td><td>398</td><td>398</td><td>398</td>
+  <td>398</td><td>398</td><td>398</td>
+  <td class="hi-green">0.00%</td><td>2.51/sec</td></tr><tr><td>POST /api/Documents/GetDocuments (keyword)</td><td>1</td>
+  <td class="hi-red">952</td><td>952</td><td>952</td><td>952</td>
+  <td>952</td><td>952</td><td>952</td>
+  <td class="hi-green">0.00%</td><td>1.05/sec</td></tr><tr><td>GET /api/UserMasterAdmin/AddUserLogoutHistory</td><td>1</td>
+  <td class="hi-red">872</td><td>872</td><td>872</td><td>872</td>
+  <td>872</td><td>872</td><td>872</td>
+  <td class="hi-green">0.00%</td><td>1.15/sec</td></tr><tr><td>Clear session variables</td><td>1</td>
+  <td>8</td><td>8</td><td>8</td><td>8</td>
+  <td>8</td><td>8</td><td>8</td>
+  <td class="hi-green">0.00%</td><td>125.0/sec</td></tr><tr class="total-row">
+  <td>TOTAL</td><td>40</td>
+  <td>423</td><td>243</td><td>8</td><td>2587</td>
+  <td>813</td><td>952</td><td>2587</td>
+  <td>0.0%</td><td>2.35/sec</td></tr></tbody>
+</table>
+
+  <h2>Top Performance Bottlenecks</h2>
+  <p style="font-size:9.5pt;color:#555;margin-bottom:6px;">APIs with average response time exceeding the <strong>300ms</strong> threshold, sorted by slowest first.</p>
+  
+<table>
+  <thead><tr>
+    <th>API / Label</th><th>Avg (ms)</th><th>90th %ile (ms)</th><th>95th %ile (ms)</th><th>Max (ms)</th><th># Samples</th>
+  </tr></thead>
+  <tbody><tr><td>POST /api/BLRAuth/GetBLRAuth</td><td class="hi-red">2587</td><td>2587</td><td>2587</td><td>2587</td><td>1</td></tr><tr><td>GET /api/Documents/GetUserDocumentFindByUserDocumentId</td><td class="hi-red">1824</td><td>1824</td><td>1824</td><td>1824</td><td>1</td></tr><tr><td>POST /api/Documents/GetDocuments (keyword)</td><td class="hi-red">952</td><td>952</td><td>952</td><td>952</td><td>1</td></tr><tr><td>GET /api/UserMasterAdmin/AddUserLogoutHistory</td><td class="hi-red">872</td><td>872</td><td>872</td><td>872</td><td>1</td></tr><tr><td>GET /api/Documents/GetLookupData/HideStatePlan</td><td class="hi-red">813</td><td>813</td><td>813</td><td>813</td><td>1</td></tr><tr><td>GET /api/Documents/GetClientSideTypeWithBothOption</td><td class="hi-red">564</td><td>564</td><td>564</td><td>564</td><td>1</td></tr><tr><td>GET /api/Plan/GetUniqueMetadataClientType</td><td class="hi-red">516</td><td>516</td><td>516</td><td>516</td><td>1</td></tr><tr><td>GET /api/Documents/GetLookupData/DocumentType</td><td class="hi-red">505</td><td>505</td><td>505</td><td>505</td><td>1</td></tr><tr><td>GET /api/Plan/GetRecentPlanFindByUserID</td><td class="hi-red">472</td><td>472</td><td>472</td><td>472</td><td>1</td></tr><tr><td>POST /api/Plan/GetPlanWithPages</td><td class="hi-red">435</td><td>435</td><td>435</td><td>435</td><td>1</td></tr><tr><td>POST /api/Documents/GetDocuments</td><td class="hi-red">406</td><td>406</td><td>406</td><td>406</td><td>1</td></tr><tr><td>POST /api/Plan/GetPlanWithPages (keyword)</td><td class="hi-red">398</td><td>398</td><td>398</td><td>398</td><td>1</td></tr><tr><td>POST /api/PlanDocument/GetDocuments</td><td class="hi-red">384</td><td>384</td><td>384</td><td>384</td><td>1</td></tr><tr><td>GET /api/Plan/GetDocumentUpdateList</td><td class="hi-red">361</td><td>361</td><td>361</td><td>361</td><td>1</td></tr><tr><td>GET /api/UserDocument/GetRecentDocumentUpdateFindByUserID</td><td class="hi-red">320</td><td>320</td><td>320</td><td>320</td><td>1</td></tr></tbody>
+</table>
+
+  <h2>Errors</h2>
+  
+<table>
+  <thead><tr><th>Label</th><th>Response Code</th><th>Message</th></tr></thead>
+  <tbody><tr><td colspan="3" style="color:green;text-align:center">No errors</td></tr></tbody>
+</table>
+
+  <h2>Top 5 Errors by Sampler</h2>
+  
+<table>
+  <thead><tr><th>Sampler Label</th><th>Response Code</th><th>Count</th><th>Message</th></tr></thead>
+  <tbody><tr><td colspan="4" style="color:green;text-align:center">No errors</td></tr></tbody>
+</table>
+
+  <div class="footer">
+    Generated by EHSPlanBuilder_Performance_Test Performance Report Generator &bull; 08-Dec-2026 11:46
+  </div>
+</div>
+</body>
+</html>

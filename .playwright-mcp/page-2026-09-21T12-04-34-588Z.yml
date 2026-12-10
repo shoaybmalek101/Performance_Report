@@ -1,0 +1,89 @@
+- generic [ref=e57]:
+  - complementary [ref=e58]:
+    - menu [ref=e60]:
+      - menuitem [ref=e61] [cursor=pointer]:
+        - link "Dashboard" [ref=e64]:
+          - /url: /dashboard
+      - menuitem "database INVENTORY" [ref=e65] [cursor=pointer]:
+        - img "database" [ref=e66]
+        - generic [ref=e69]: INVENTORY
+      - menuitem "dollar-circle PURCHASE" [ref=e70] [cursor=pointer]:
+        - img "dollar-circle" [ref=e71]
+        - generic [ref=e74]: PURCHASE
+      - menuitem "line-chart SALES" [ref=e75] [cursor=pointer]:
+        - img "line-chart" [ref=e76]
+        - generic [ref=e79]: SALES
+      - menuitem "split-cells OPERATIONS" [ref=e80] [cursor=pointer]:
+        - img "split-cells" [ref=e81]
+        - generic [ref=e84]: OPERATIONS
+      - menuitem "rocket MARKETING" [ref=e85] [cursor=pointer]:
+        - img "rocket" [ref=e86]
+        - generic [ref=e89]: MARKETING
+      - menuitem "appstore WAREHOUSE" [ref=e90] [cursor=pointer]:
+        - img "appstore" [ref=e91]
+        - generic [ref=e94]: WAREHOUSE
+      - menuitem "form COMPLIANCE" [ref=e95] [cursor=pointer]:
+        - img "form" [ref=e96]
+        - generic [ref=e100]: COMPLIANCE
+      - menuitem "trademark BROKERS" [ref=e101] [cursor=pointer]:
+        - img "trademark" [ref=e102]
+        - generic [ref=e104]: BROKERS
+      - menuitem "trademark REPORTS" [ref=e105] [cursor=pointer]:
+        - img "trademark" [ref=e106]
+        - generic [ref=e109]: REPORTS
+      - menuitem "trademark USERS" [ref=e110] [cursor=pointer]:
+        - img "trademark" [ref=e111]
+        - generic [ref=e113]: USERS
+      - menuitem "setting SETTINGS" [ref=e114] [cursor=pointer]:
+        - img "setting" [ref=e115]
+        - generic [ref=e118]: SETTINGS
+  - generic [ref=e119]:
+    - banner [ref=e120]:
+      - generic [ref=e121]:
+        - img "menu" [ref=e122] [cursor=pointer]
+        - generic [ref=e125]:
+          - img "user" [ref=e127] [cursor=pointer]
+          - generic [ref=e132]:
+            - combobox [ref=e134]
+            - generic: Global Search
+          - button [ref=e135] [cursor=pointer]:
+            - img "close" [ref=e137]
+      - generic [ref=e140]: ERP v2.1.18
+    - main [ref=e142]:
+      - generic [ref=e143]:
+        - textbox "Business Name, Customer Name, Email, Phone" [ref=e149]
+        - generic [ref=e151]:
+          - generic "Is Active?:" [ref=e153]: "Is Active? :"
+          - switch "Is Active? :" [checked] [ref=e157] [cursor=pointer]
+        - button "Search" [ref=e164] [cursor=pointer]
+      - button [ref=e169] [cursor=pointer]:
+        - link:
+          - /url: /add-customerlookup
+      - generic [ref=e171]:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - table:
+                  - rowgroup:
+                    - row "Business Name Name Email Customer Balance Account Manager":
+                      - columnheader
+                      - columnheader "Business Name"
+                      - columnheader "Name"
+                      - columnheader "Email"
+                      - columnheader "Customer Balance"
+                      - columnheader "Account Manager"
+              - generic:
+                - table:
+                  - rowgroup:
+                    - generic: Business Name
+                    - generic: Name
+                    - generic: Email
+                    - generic: Customer Balance
+                    - generic: Account Manager
+                    - row "No data No data":
+                      - cell "No data No data":
+                        - generic:
+                          - generic:
+                            - img "No data"
+                          - generic: No data

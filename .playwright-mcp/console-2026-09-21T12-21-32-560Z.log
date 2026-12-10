@@ -1,0 +1,6 @@
+[      41ms] [ERROR] The source list for the Content Security Policy directive 'img-src' contains an invalid source: 'https://*.s3.*.amazonaws.com'. It will be ignored. @ https://erp.dev.szwholesale.net:52182/:0
+[      41ms] [ERROR] The source list for the Content Security Policy directive 'img-src' contains an invalid source: 'https://*.s3.*.amazonaws.com'. It will be ignored. @ https://erp.dev.szwholesale.net:52182/:0
+[    2220ms] [LOG] null @ https://erp.dev.szwholesale.net:52182/static/js/8550.1eba7dda.chunk.js:0
+[    2222ms] [LOG] props in searcharea @ https://erp.dev.szwholesale.net:52182/static/js/8550.1eba7dda.chunk.js:0
+[    2222ms] [LOG] POP @ https://erp.dev.szwholesale.net:52182/static/js/8550.1eba7dda.chunk.js:0
+[    3225ms] [LOG] 167 @ https://erp.dev.szwholesale.net:52182/static/js/8550.1eba7dda.chunk.js:0
