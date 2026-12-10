@@ -1,0 +1,29 @@
+# Playwright MCP logs
+.playwright-mcp/
+
+# Generated HTML reports
+results/*.html
+
+# JTL result files
+results/*.jtl
+jmeter/**/*.jtl
+
+# JMeter smoke report output
+jmeter/**/report_smoke/
+
+# JMeter log
+jmeter/**/*.log
+
+# Aggregate/summary CSVs
+aggregate.csv
+summary.csv
+jmeter/aggregate.csv
+
+# Python cache
+scripts/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Temp files
+v.txt
+verify.txt
